@@ -1,0 +1,15 @@
+================================================================================
+EU CLIMATE POLICY EXTRACTION & GROUNDING AUDIT REPORT (Mode: rule)
+================================================================================
+Documents Audited           : 14
+Exact Quote Grounding Rate  : 100.0%
+Numeric Claim Grounding Rate: 100.0%
+Mean NACE Sector Extraction : Precision=100.0%, Recall=100.0%, F1=100.0%
+
+Field-Level Accuracy vs. Human Gold Benchmark:
+  - instrument_type         : 100.0%
+  - adoption_year           : 100.0%
+  - effective_year          : 100.0%
+  - mechanism               : 92.9%
+  - free_allocation_rule    : 100.0%
+  - headline_target_pct     : 85.7%

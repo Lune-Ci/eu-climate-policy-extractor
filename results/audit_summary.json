@@ -1,0 +1,257 @@
+{
+  "mode": "rule",
+  "n_documents": 14,
+  "exact_quote_grounding_pct": 100.0,
+  "numeric_grounding_pct": 100.0,
+  "mean_nace_precision_pct": 100.0,
+  "mean_nace_recall_pct": 100.0,
+  "mean_nace_f1_pct": 100.0,
+  "field_accuracy_pct": {
+    "instrument_type": 100.0,
+    "adoption_year": 100.0,
+    "effective_year": 100.0,
+    "mechanism": 92.86,
+    "free_allocation_rule": 100.0,
+    "headline_target_pct": 85.71
+  },
+  "per_document": [
+    {
+      "celex_id": "32003L0087",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32015D1814",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32018L0410",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": false,
+        "free_allocation_rule": true,
+        "headline_target_pct": false
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32019D0708",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32021R1119",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023D0852",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023R0955",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023R0956",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023L0958",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023L0959",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023L1791",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023L2413",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32023R2405",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": false
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    },
+    {
+      "celex_id": "32024R1735",
+      "exact_quote_grounded": true,
+      "quote_similarity": 1.0,
+      "numeric_grounded": true,
+      "field_matches": {
+        "instrument_type": true,
+        "adoption_year": true,
+        "effective_year": true,
+        "mechanism": true,
+        "free_allocation_rule": true,
+        "headline_target_pct": true
+      },
+      "nace_precision": 1.0,
+      "nace_recall": 1.0,
+      "nace_f1": 1.0
+    }
+  ]
+}

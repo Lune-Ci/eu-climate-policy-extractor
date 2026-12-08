@@ -1,0 +1,100 @@
+[
+  {
+    "celex_id": "32003L0087",
+    "official_ref": "Directive 2003/87/EC",
+    "short_name": "EU ETS Founding Directive",
+    "oj_citation": "OJ L 275, 25.10.2003",
+    "text": "Directive 2003/87/EC of the European Parliament and of the Council of 13 October 2003 establishes a scheme for greenhouse gas emission allowance trading within the Community. Effective from 2005, the cap-and-trade mechanism covers power generation (NACE D35) and energy-intensive manufacturing including refineries (C19), steel (C24), cement (C23), and pulp and paper (C17). During initial phases, over 90% of allowances were allocated through free allocation to mitigate carbon leakage."
+  },
+  {
+    "celex_id": "32015D1814",
+    "official_ref": "Decision (EU) 2015/1814",
+    "short_name": "Market Stability Reserve (MSR)",
+    "oj_citation": "OJ L 264, 9.10.2015",
+    "text": "Decision (EU) 2015/1814 adopted in 2015 establishes a Market Stability Reserve for the Union greenhouse gas emission trading scheme, operational from 2019. The reserve operates as a quantity-based supply-adjustment mechanism absorbing surplus allowances whenever total allowances in circulation exceed 833 million, affecting all EU ETS regulated sectors (D35, C17, C19, C20, C23, C24) without altering direct free allocation rules."
+  },
+  {
+    "celex_id": "32018L0410",
+    "official_ref": "Directive (EU) 2018/410",
+    "short_name": "EU ETS Phase IV Revision",
+    "oj_citation": "OJ L 76, 19.3.2018",
+    "text": "Directive (EU) 2018/410 adopted in 2018 amends Directive 2003/87/EC to enhance cost-effective emission reductions for Phase IV starting in 2021. It raises the annual linear reduction factor of the EU ETS cap to 2.2% per year and targets a 43% emissions cut by 2030 relative to 2005 across power (D35) and heavy industry (C17, C19, C20, C23, C24), while preserving targeted free allocation for carbon-leakage sectors alongside full auctioning in power generation."
+  },
+  {
+    "celex_id": "32019D0708",
+    "official_ref": "Delegated Decision (EU) 2019/708",
+    "short_name": "Phase IV Carbon Leakage List",
+    "oj_citation": "OJ L 120, 8.5.2019",
+    "text": "Commission Delegated Decision (EU) 2019/708 adopted in 2019 determines the sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030. Effective from 2021, eligible manufacturing sectors including pulp and paper (C17), refineries (C19), chemicals (C20), cement and minerals (C23), and basic metals and steel (C24) receive 100% benchmark-based free allocation as a transitional competitiveness shield."
+  },
+  {
+    "celex_id": "32021R1119",
+    "official_ref": "Regulation (EU) 2021/1119",
+    "short_name": "European Climate Law",
+    "oj_citation": "OJ L 243, 9.7.2021",
+    "text": "Regulation (EU) 2021/1119 adopted in 2021 and effective from 2021 enshrines the EU objective of climate neutrality by 2050 into binding law. As an economy-wide legislative framework covering energy (D35), industry (C17, C19, C20, C23, C24), transport (H49, H50, H51), and buildings (F41), it sets a legally binding intermediate target of at least 55% net domestic greenhouse gas emissions reduction by 2030 compared to 1990 levels."
+  },
+  {
+    "celex_id": "32023D0852",
+    "official_ref": "Decision (EU) 2023/852",
+    "short_name": "MSR Revision 2023–2030",
+    "oj_citation": "OJ L 110, 25.4.2023",
+    "text": "Decision (EU) 2023/852 adopted in 2023 amends Decision (EU) 2015/1814 to maintain the doubled 24% intake rate of the Market Stability Reserve until 2030, effective from 2023. The supply-adjustment mechanism tightens allowance liquidity across all EU ETS installations (D35, C17, C19, C20, C23, C24) while retaining unchanged statutory free allocation provisions."
+  },
+  {
+    "celex_id": "32023R0955",
+    "official_ref": "Regulation (EU) 2023/955",
+    "short_name": "Social Climate Fund",
+    "oj_citation": "OJ L 130, 16.5.2023",
+    "text": "Regulation (EU) 2023/955 adopted in 2023 establishes the Social Climate Fund operating from 2026 to 2032 to cushion distributional impacts of ETS2 on vulnerable households and micro-enterprises. Financed via ETS2 auction revenues up to 65 billion EUR (plus 25% national co-financing), this fiscal transfer and subsidy mechanism supports clean mobility (H49) and building renovation (F41) with no free allocation component."
+  },
+  {
+    "celex_id": "32023R0956",
+    "official_ref": "Regulation (EU) 2023/956",
+    "short_name": "Carbon Border Adjustment Mechanism (CBAM)",
+    "oj_citation": "OJ L 130, 16.5.2023",
+    "text": "Regulation (EU) 2023/956 adopted in 2023 establishes a Carbon Border Adjustment Mechanism with transitional reporting from 2023 and financial certificate obligations effective from 2026. This border carbon pricing mechanism covers imports of cement (C23), iron and steel (C24), aluminium (C24), fertilizers and chemicals (C20), hydrogen, and electricity (D35), phasing out EU ETS free allocation in CBAM sectors to 0% by 2034 (gradual phase-out)."
+  },
+  {
+    "celex_id": "32023L0958",
+    "official_ref": "Directive (EU) 2023/958",
+    "short_name": "EU ETS Aviation Revision",
+    "oj_citation": "OJ L 130, 16.5.2023",
+    "text": "Directive (EU) 2023/958 adopted in 2023 revises Directive 2003/87/EC regarding aviation's contribution to the Union economy-wide emission reduction target, effective from 2024. The cap-and-trade reform accelerates the phase-out of free allocation for intra-EEA air transport (H51), reducing free allowances by 25% in 2024 and 50% in 2025 toward full auctioning (0% free allocation) from 2026."
+  },
+  {
+    "celex_id": "32023L0959",
+    "official_ref": "Directive (EU) 2023/959",
+    "short_name": "Fit for 55 EU ETS & ETS2 Reform",
+    "oj_citation": "OJ L 130, 16.5.2023",
+    "text": "Directive (EU) 2023/959 adopted in 2023 strengthens the EU ETS cap to achieve a 62% emissions reduction by 2030 relative to 2005, effective from 2024. The cap-and-trade reform raises the linear reduction factor to 4.3% (2024–2027) and 4.4% (from 2028), extends ETS coverage to maritime transport (H50), establishes separate ETS2 carbon pricing for buildings (F41) and road transport (H49), and legislates the phase-out of free allocation in CBAM sectors (C20, C23, C24, D35)."
+  },
+  {
+    "celex_id": "32023L1791",
+    "official_ref": "Directive (EU) 2023/1791",
+    "short_name": "Energy Efficiency Directive (Recast)",
+    "oj_citation": "OJ L 231, 20.9.2023",
+    "text": "Directive (EU) 2023/1791 adopted in 2023 and effective from 2023 recasts the EU Energy Efficiency Directive under the Fit for 55 package. As a regulatory standard and mandate covering buildings (F41), industry (C17, C19, C20, C23, C24), energy supply (D35), and transport (H49), it sets a legally binding target to reduce Union final energy consumption by 11.7% by 2030 relative to 2020 reference projections, with no carbon allowance free allocation."
+  },
+  {
+    "celex_id": "32023L2413",
+    "official_ref": "Directive (EU) 2023/2413",
+    "short_name": "Renewable Energy Directive (RED III)",
+    "oj_citation": "OJ L, 31.10.2023",
+    "text": "Directive (EU) 2023/2413 (RED III) adopted in 2023 and effective from 2023 amends Directive (EU) 2018/2001 to accelerate clean energy deployment. This regulatory mandate raises the binding Union renewable energy share target to at least 42.5% of gross final energy consumption by 2030 across electricity (D35), industry (C20, C24), buildings (F41), and transport (H49, H50, H51), without free allocation mechanisms."
+  },
+  {
+    "celex_id": "32023R2405",
+    "official_ref": "Regulation (EU) 2023/2405",
+    "short_name": "ReFuelEU Aviation",
+    "oj_citation": "OJ L, 31.10.2023",
+    "text": "Regulation (EU) 2023/2405 adopted in 2023 establishes a binding fuel-blending mandate for sustainable aviation fuels (SAF) at Union airports, effective from 2025. Targeting air transport (H51) and fuel suppliers (C19), the regulatory standard requires a minimum SAF share rising from 2% in 2025 to 6% in 2030 and 70% by 2050, with no free allocation provisions."
+  },
+  {
+    "celex_id": "32024R1735",
+    "official_ref": "Regulation (EU) 2024/1735",
+    "short_name": "Net-Zero Industry Act (NZIA)",
+    "oj_citation": "OJ L, 28.6.2024",
+    "text": "Regulation (EU) 2024/1735 adopted in 2024 and effective from 2024 establishes a framework of measures for strengthening Europe's net-zero technology manufacturing ecosystem. As an industrial policy and permitting-acceleration instrument targeting clean-tech manufacturing (C27, C28) and power/storage (D35), it sets a benchmark for domestic manufacturing capacity to meet at least 40% of the Union's annual deployment needs by 2030, with no free allocation mechanism."
+  }
+]
